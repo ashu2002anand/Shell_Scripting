@@ -25,3 +25,39 @@ for color in "${arr[@]}"
 do
     echo "Color: $color"
 done
+
+#while loop example
+count=0
+num=10
+
+while [[ $count -le $num ]]
+do
+    echo "You are rocking!!"
+    let count++
+done
+
+#Until loop exmaple
+until [[ $count -eq 1 ]]
+do
+    echo "Maa ki chuttttt"
+    let count--
+done
+
+
+<<comment
+    Infinite loop: for tracking countinuous any thing
+    syntax example
+        while true
+        do
+            echo "Hi"
+            sleep 2s
+        done
+    it can be implemented by any loop eg. for/while/until
+comment
+
+# Infinite loop example
+while true
+do
+    echo "Gaand Masti dekh rahe ho chote aadmi ki"
+    sleep 2s
+done
