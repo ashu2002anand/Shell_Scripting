@@ -1,0 +1,43 @@
+whoami:
+    tells the user name
+
+echo $0:
+    tells the default shell scripting
+
+cat/etc/shell: tells abou the different shells avialbale in the distros.
+
+How to run a scrpit:
+    Make sure script has execute permission "rwx"
+
+    run using
+        ./script.sh
+        /path/script.sh
+        bash script.sh
+
+    ctrl + c to terminate
+    ctrl + z to stop
+
+Comments:
+
+    using #
+    #This is a Comment
+
+    Multi-line Comment
+    <<Comment
+    ......
+    Multi line Comments
+    ......
+    Comment
+
+Variable:
+    to define Variable
+        a=10
+        name="ashutosh anand"
+    to use variable
+        use $name subscript
+
+Constant variable:
+    once defined a variable and don't wanna change it until end of the script
+
+    readonly var_name="HI"
+    

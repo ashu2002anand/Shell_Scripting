@@ -27,4 +27,4 @@ readonly father_name="k k Choudhary"
 echo "My father's name is $father_name"
 
 #trying to change teh read only variable
-father_name="asd"
+#father_name="asd"
