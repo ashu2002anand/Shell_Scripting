@@ -11,3 +11,9 @@ then
 else
     echo "YOu can't vote."
 fi
+
+# Ternary operator
+
+read -p "Enter your age : " age1
+
+[[ $age1 -gt 18 ]] && echo "You are adult" || echo "You are not adult"
